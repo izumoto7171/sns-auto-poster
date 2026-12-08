@@ -1240,5 +1240,23 @@
     "products": 10,
     "posted_at": "2026-12-06T02:03:17.107531",
     "success": true
+  },
+  {
+    "category_key": "smart_home",
+    "name": "スマートホーム",
+    "title": "【2026年版】一人暮らしにおすすめスマートホーム家電TOP10｜Amazon",
+    "url": "https://smart-earn-life.hateblo.jp/entry/2026/12/08/155918",
+    "products": 10,
+    "posted_at": "2026-12-08T06:59:19.511798",
+    "success": true
+  },
+  {
+    "category_key": "pc",
+    "name": "PC・デスク環境",
+    "title": "【2026年版】デスク環境を快適にするPC周辺機器おすすめTOP10｜Amazon",
+    "url": "https://smart-earn-life.hateblo.jp/entry/2026/12/08/160107",
+    "products": 10,
+    "posted_at": "2026-12-08T07:01:07.913721",
+    "success": true
   }
 ]
