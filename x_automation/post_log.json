@@ -1,17 +1,5 @@
 [
   {
-    "posted_at": "2026-09-22T01:25:44.210512",
-    "datetime": "2026-09-22T01:25:44.210512",
-    "platform": "x",
-    "type": "a8",
-    "label": "A8アフィリエイト",
-    "chars": 40,
-    "content": "これ、知らないと損かもしれない。\n楽天カード、新規申込・利用の特典がついてくる。",
-    "text": "これ、知らないと損かもしれない。\n楽天カード、新規申込・利用の特典がついてくる。",
-    "success": false,
-    "mode": "live"
-  },
-  {
     "posted_at": "2026-09-22T17:36:39.439580",
     "datetime": "2026-09-22T17:36:39.439580",
     "platform": "x",
@@ -2396,6 +2384,18 @@
     "chars": 68,
     "content": "一人暮らしで地味に困ってたこと、Baseus 67W USB-C 急で解決した。24%OFFで買えた。\n今24%OFF、詳細はツリーへ↓",
     "text": "一人暮らしで地味に困ってたこと、Baseus 67W USB-C 急で解決した。24%OFFで買えた。\n今24%OFF、詳細はツリーへ↓",
+    "success": false,
+    "mode": "live"
+  },
+  {
+    "posted_at": "2026-12-20T01:39:55.931134",
+    "datetime": "2026-12-20T01:39:55.931134",
+    "platform": "x",
+    "type": "amazon_thread",
+    "label": "Amazon商品紹介",
+    "chars": 68,
+    "content": "一人暮らしで地味に困ってたこと、Anker Soundcore Liで解決した。20%OFFで買えた。\n今20%OFF、詳細はツリーへ↓",
+    "text": "一人暮らしで地味に困ってたこと、Anker Soundcore Liで解決した。20%OFFで買えた。\n今20%OFF、詳細はツリーへ↓",
     "success": false,
     "mode": "live"
   }
