@@ -1384,5 +1384,23 @@
     "products": 10,
     "posted_at": "2026-12-23T01:00:14.400606",
     "success": true
+  },
+  {
+    "category_key": "cleaning",
+    "name": "掃除・生活家電",
+    "title": "【2026年版】コスパ最強の掃除家電ランキングTOP10｜Amazonおすすめ",
+    "url": "https://smart-earn-life.hateblo.jp/entry/2026/12/24/100506",
+    "products": 10,
+    "posted_at": "2026-12-24T01:05:07.483118",
+    "success": true
+  },
+  {
+    "category_key": "daily_goods",
+    "name": "日用品・消耗品",
+    "title": "【2026年版】一人暮らしの日用品おすすめTOP10｜Amazonで揃える節約術",
+    "url": "https://smart-earn-life.hateblo.jp/entry/2026/12/24/100655",
+    "products": 10,
+    "posted_at": "2026-12-24T01:06:55.848337",
+    "success": true
   }
 ]
